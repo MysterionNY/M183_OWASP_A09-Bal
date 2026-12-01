@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M183 – OWASP A09 Login</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 400px;
+            padding: 32px;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 14px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 7px 12px;
+            border-radius: 6px;
+            background: #7f1d1d;
+            color: #fecaca;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .badge-secure {
+            background: #14532d;
+            color: #bbf7d0;
+        }
+
+        h1 {
+            margin: 20px 0 8px;
+        }
+
+        .subtitle {
+            margin-bottom: 28px;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #475569;
+            border-radius: 6px;
+            background: #0f172a;
+            color: white;
+            font-size: 15px;
+        }
+
+        input:focus {
+            outline: 2px solid #38bdf8;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        .message {
+            padding: 12px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .error {
+            background: #7f1d1d;
+            color: #fecaca;
+        }
+
+        .success {
+            background: #14532d;
+            color: #bbf7d0;
+        }
+
+        .footer {
+            margin-top: 24px;
+            color: #64748b;
+            font-size: 12px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="login-card">
+        {% if version == "secure" %}
+            <span class="badge badge-secure">SECURE VERSION</span>
+        {% else %}
+            <span class="badge">VULNERABLE VERSION</span>
+        {% endif %}
+
+        <h1>Login</h1>
+        <p class="subtitle">
+            M183 – OWASP A09 Demonstration
+        </p>
+
+        {% if error %}
+            <div class="message error" role="alert">
+                {{ error }}
+            </div>
+        {% endif %}
+
+        {% if success %}
+            <div class="message success" role="status">
+                {{ success }}
+            </div>
+        {% endif %}
+
+        <form action="/login" method="POST">
+            <label for="username">Benutzername</label>
+            <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Benutzername eingeben"
+                autocomplete="username"
+                required
+            >
+
+            <label for="password">Passwort</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Passwort eingeben"
+                autocomplete="current-password"
+                required
+            >
+
+            <button type="submit">Anmelden</button>
+        </form>
+
+        <p class="footer">
+            Educational Security Demo – Localhost Only
+        </p>
+    </main>
+</body>
+</html>

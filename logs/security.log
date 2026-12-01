@@ -1,0 +1,13 @@
+{"timestamp": "2026-11-29T12:06:57.358423+00:00", "event": "LOGIN_FAILED", "user_id": "cc953b849b63", "source_ip": "127.0.0.1", "failed_attempts": 1}
+{"timestamp": "2026-11-29T12:06:59.443392+00:00", "event": "LOGIN_FAILED", "user_id": "cc953b849b63", "source_ip": "127.0.0.1", "failed_attempts": 2}
+{"timestamp": "2026-11-29T12:07:01.220776+00:00", "event": "LOGIN_FAILED", "user_id": "cc953b849b63", "source_ip": "127.0.0.1", "failed_attempts": 3}
+{"timestamp": "2026-11-29T12:07:02.899163+00:00", "event": "LOGIN_FAILED", "user_id": "cc953b849b63", "source_ip": "127.0.0.1", "failed_attempts": 4}
+{"timestamp": "2026-11-29T12:07:04.832736+00:00", "event": "LOGIN_FAILED", "user_id": "cc953b849b63", "source_ip": "127.0.0.1", "failed_attempts": 5}
+{"timestamp": "2026-11-29T12:07:04.833529+00:00", "event": "BRUTE_FORCE_SUSPECTED", "source_ip": "127.0.0.1", "failed_attempts": 5, "window_seconds": 120, "message": "Mehrere fehlgeschlagene Anmeldungen erkannt"}
+{"timestamp": "2026-12-01T09:29:20.011660+00:00", "event": "LOGIN_FAILED", "user_id": "8c6976e5b541", "source_ip": "127.0.0.1", "failed_attempts": 1}
+{"timestamp": "2026-12-01T09:29:32.573176+00:00", "event": "LOGIN_FAILED", "user_id": "8c6976e5b541", "source_ip": "127.0.0.1", "failed_attempts": 2}
+{"timestamp": "2026-12-01T09:29:34.157943+00:00", "event": "LOGIN_FAILED", "user_id": "8c6976e5b541", "source_ip": "127.0.0.1", "failed_attempts": 3}
+{"timestamp": "2026-12-01T09:29:35.976174+00:00", "event": "LOGIN_FAILED", "user_id": "8c6976e5b541", "source_ip": "127.0.0.1", "failed_attempts": 4}
+{"timestamp": "2026-12-01T09:29:37.457795+00:00", "event": "LOGIN_FAILED", "user_id": "8c6976e5b541", "source_ip": "127.0.0.1", "failed_attempts": 5}
+{"timestamp": "2026-12-01T09:29:37.458186+00:00", "event": "BRUTE_FORCE_SUSPECTED", "source_ip": "127.0.0.1", "failed_attempts": 5, "window_seconds": 120, "message": "Mehrere fehlgeschlagene Anmeldungen erkannt"}
+{"timestamp": "2026-12-01T09:29:39.923578+00:00", "event": "LOGIN_FAILED", "user_id": "8c6976e5b541", "source_ip": "127.0.0.1", "failed_attempts": 6}
